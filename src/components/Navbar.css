@@ -1,0 +1,15 @@
+.navbar {
+  background: #333;
+  padding: 10px;
+}
+
+.nav-link {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
